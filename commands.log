@@ -1,0 +1,1130 @@
+[2025-02-20 10:16:31]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:16:32]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:16:34]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:16:34]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:16:35]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:16:36]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:16:36]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:16:37]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:16:38]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:16:38]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:16:39]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:16:39]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:16:40]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:16:41]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:16:41]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:16:45]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:21:30]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:21:31]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:21:31]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F4)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:21:32]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:21:32]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:21:33]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:21:33]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:21:34]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:21:34]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:21:35]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:21:36]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:21:36]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:21:37]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:21:38]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:21:42]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:21:43]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:21:44]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:26:15]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:26:15]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:26:16]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F4)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:26:17]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:26:17]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:26:18]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:26:18]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:26:19]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:26:20]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:26:22]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{LEFT}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:26:23]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{RIGHT}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:26:25]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:29:05]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F4)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:29:05]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:29:06]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:29:06]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:29:07]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:29:08]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F4)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:29:09]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F4)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:29:11]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F4)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:29:15]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F4)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:29:15]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F4)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:29:16]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:29:22]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F4)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:29:22]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F4)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:29:23]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:29:23]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^(F6)');
+输出: 
+状态码: 0
+
+[2025-02-20 10:29:24]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:29:24]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:30:58]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:31:02]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:31:03]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:31:04]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:31:04]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:31:05]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:31:06]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:31:06]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:31:06]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:31:07]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:31:07]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:31:07]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:31:08]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:31:08]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:31:08]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:31:09]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:35:24]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:15]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:16]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:17]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:19]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:19]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:19]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:20]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:20]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:20]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:20]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:20]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:21]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:21]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:21]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:21]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:22]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:22]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:22]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:22]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:22]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:23]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:23]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:23]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:23]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:24]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:24]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:25]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:25]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:26]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:26]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:27]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:27]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:28]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:28]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:29]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:29]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:29]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:30]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:30]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:31]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:31]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:32]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:32]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:32]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:33]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:33]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:34]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:34]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:35]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:35]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:35]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:36]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:36]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:37]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:37]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:40]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:42]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{LEFT}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:45:43]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:08]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:10]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:11]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:11]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:12]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:12]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:12]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:13]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:13]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:14]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:15]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:15]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:16]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:16]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:17]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:17]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:18]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:18]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:18]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:20]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{RIGHT}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:23]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:23]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:24]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:30]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{LEFT}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:31]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{LEFT}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:33]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{LEFT}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:35]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{LEFT}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:38]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{LEFT}');
+输出: 
+状态码: 0
+
+[2025-02-20 10:50:41]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2025-02-20 12:02:01]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2025-02-20 12:02:02]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2025-02-20 12:22:34]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2025-02-20 12:22:47]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2025-02-20 12:22:50]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{RIGHT}');
+输出: 
+状态码: 0
+
+[2025-02-20 12:22:51]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{RIGHT}');
+输出: 
+状态码: 0
+
+[2025-02-20 12:22:54]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 12:22:55]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 12:22:55]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 12:22:55]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 12:22:56]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 12:22:56]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 12:22:56]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 12:22:56]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 12:22:56]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 12:22:57]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 12:22:57]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 12:22:57]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 12:22:57]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 12:22:58]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 12:22:58]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{RIGHT}');
+输出: 
+状态码: 0
+
+[2025-02-20 12:22:58]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 12:22:58]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 12:23:00]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{RIGHT}');
+输出: 
+状态码: 0
+
+[2025-02-20 12:28:28]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2025-02-20 13:28:10]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2025-02-20 13:28:10]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2025-02-20 13:28:11]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2025-02-20 13:28:14]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 13:28:14]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 13:28:15]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2025-02-20 13:28:38]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 13:28:38]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 13:28:38]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 13:28:39]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 13:28:39]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 13:28:40]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 13:28:40]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 13:28:40]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 13:28:41]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 13:28:41]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 13:28:42]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 13:28:42]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 13:28:43]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
+[2025-02-20 13:29:50]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2026-12-20 00:46:16]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 5
+
+[2026-12-20 00:46:30]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 5
+
+[2026-12-20 00:46:46]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 5
+
+[2026-12-20 00:47:23]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 5
+
+[2026-12-20 00:47:24]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{RIGHT}');
+输出: 
+状态码: 5
+
+[2026-12-20 00:47:24]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 5
+
+[2026-12-20 00:48:47]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 5
+
+[2026-12-20 00:49:48]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 5
+
+[2026-12-20 00:49:49]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{LEFT}');
+输出: 
+状态码: 5
+
+[2026-12-20 00:49:49]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 5
+
+[2026-12-20 00:50:09]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{DOWN}');
+输出: 
+状态码: 0
+
+[2026-12-20 00:50:10]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{RIGHT}');
+输出: 
+状态码: 0
+
+[2026-12-20 00:50:11]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{LEFT}');
+输出: 
+状态码: 0
+
+[2026-12-20 00:50:12]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F4}');
+输出: 
+状态码: 0
+
+[2026-12-20 00:50:13]
+命令: Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SendKeys]::SendWait('^{F6}');
+输出: 
+状态码: 0
+
