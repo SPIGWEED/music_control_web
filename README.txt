@@ -21,12 +21,13 @@
   否则手机访问不到电脑
 - 端口固定 8090，被占用时启动脚本会提示
 
-【快捷键（由 server.php 的 HOTKEYS 决定，可用记事本改）】
-上一曲    → send: ^{LEFT}   实际媒体键: Ctrl + ←
-下一曲    → send: ^{RIGHT}  实际媒体键: Ctrl + →
-播放/暂停 → send: ^{DOWN}   实际媒体键: Ctrl + ↓
-音量 +    → send: ^{F4}     实际媒体键: Ctrl + F4
-音量 -    → send: ^{F6}     实际媒体键: Ctrl + F6
+【按键方式（server.php 顶部 MODE 可切换）】
+MODE = 'media'（默认）：发系统多媒体键，不挑前台窗口，PotPlayer 等播放器都能收到
+  上一曲 0xB1 ｜ 下一曲 0xB0 ｜ 播放暂停 0xB3 ｜ 音量+ 0xAF ｜ 音量- 0xAE
+  注意：音量 ± 调的是 Windows 系统音量
+MODE = 'keys'（备用）：PowerShell SendKeys，只发给当前前台窗口，播放器要在最前面
+  上一曲 ^{LEFT} ｜ 下一曲 ^{RIGHT} ｜ 播放暂停 ^{DOWN} ｜ 音量+ ^{F4} ｜ 音量- ^{F6}
+  （旧版「点了没反应」就是因为它发给了当时最前面的窗口，改 media 后已解决）
 
 【文件说明】
 一键启动.bat   入口：启动服务 + 打开首页

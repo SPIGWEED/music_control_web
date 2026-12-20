@@ -36,7 +36,7 @@
 停止服务.bat     停掉占用 8090 端口的服务进程
 index.php        电脑端首页：二维码 + 在线状态心跳
 remote.html      手机端遥控器页面
-server.php       接口：接收指令并用 PowerShell SendKeys 注入媒体热键
+server.php       接口：接收指令并注入按键（默认系统多媒体键，可切 SendKeys）
 getip.php        取本机局域网 IP（启动脚本与首页共用）
 vendor/          本地二维码库 qrcode.min.js
 README.txt       原版使用说明（含键位代码表）
@@ -53,9 +53,24 @@ README.txt       原版使用说明（含键位代码表）
 | `GET /server.php?action=vol_up` | 音量 + |
 | `GET /server.php?action=vol_down` | 音量 − |
 
-## 自定义键位
+## 按键实现方式
 
-改 `server.php` 顶部的 `HOTKEYS` 即可，值为 PowerShell `SendKeys` 语法：
+`server.php` 顶部的 `MODE` 决定按键注入方式：
+
+- **`media`（默认，推荐）**：发送系统多媒体键（`keybd_event`），不管当前前台是哪个窗口都能送达播放器；音量 ± 调的是 Windows 系统音量
+- **`keys`（备用）**：传统 PowerShell `SendKeys`（Ctrl+← / → / ↓、Ctrl+F4/F6），只发给当前前台窗口，播放器必须处于最前面
+
+`media` 模式对应的虚拟键码：
+
+| 动作 | 多媒体键 | VK |
+| --- | --- | --- |
+| 上一曲 | 上一曲 | `0xB1` |
+| 下一曲 | 下一曲 | `0xB0` |
+| 播放 / 暂停 | 播放/暂停 | `0xB3` |
+| 音量 + | 音量加 | `0xAF` |
+| 音量 − | 音量减 | `0xAE` |
+
+`keys` 模式下改其中的 `HOTKEYS` 即可，值为 PowerShell `SendKeys` 语法：
 
 ```php
 const HOTKEYS = [
@@ -75,6 +90,8 @@ const HOTKEYS = [
 
 示例：改为 `Ctrl+↑` / `Ctrl+↓` 调音量 → `'^{UP}'` / `'^{DOWN}'`。
 
+> 此前用 `SendKeys` 时出现过「手机点了没反应」：请求其实到了电脑、命令也执行成功（状态码 0），但按键发给了当时在最前面的窗口（比如播放器的「参数选项」或浏览器），播放器根本没收到。改用多媒体键后就不依赖前台窗口了。
+
 ## 手动启动（等价命令）
 
 ```bash
@@ -86,7 +103,7 @@ php -S 0.0.0.0:8090 -t .
 
 - **手机扫码打不开**：确认手机和电脑在同一局域网；确认防火墙放行了 `php.exe`；确认电脑 IP 没变。
 - **端口被占用**：改 `一键启动.bat` 里的 `PORT`（默认 8090）。
-- **按键没反应**：`SendKeys` 作用于当前前台窗口，先让播放器窗口处于激活状态。
+- **按键没反应**：默认 `media` 模式发系统多媒体键，PotPlayer 等主流播放器都能收到；确认播放器没有停在弹窗（如「参数选项」）里。若需要老式的 Ctrl+方向键，把 `server.php` 的 `MODE` 改成 `'keys'` 并让播放器窗口在前台。
 - **启动超时**：多半是 8090 被别的程序占了，看脚本提示。
 
 ## 安全提示
