@@ -1,0 +1,9 @@
+# 运行日志
+requests.log
+commands.log
+
+# 临时/调试文件
+_t*.bat
+_t*.txt
+_debug.php
+*.tmp
